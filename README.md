@@ -8,6 +8,13 @@ My dog keeps going up the stairs, even though he's not allowed to, and he especi
 
 ## Demo
 
+**Turn on sound to hear the alert!**
+
+https://github.com/user-attachments/assets/07d82c86-5c69-4216-ab7d-18ea354e9d52
+
+As you can see in the demo video, the Pi detected my dog and played a warning sound, which made him return downstairs.
+
+
 <p align="center">
   <img src="demo/telegram_ss.png" alt="Telegram detection screenshot" width="200">
   <img src="demo/setup.jpg" alt="The setup" width="520">
