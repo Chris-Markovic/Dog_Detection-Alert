@@ -1,0 +1,12 @@
+# compiled program and runtime output
+stream
+alert.jpg
+
+# secrets - never commit these
+telegram.env
+
+# large / personal files
+*.caffemodel
+*.wav
+
+.DS_Store
