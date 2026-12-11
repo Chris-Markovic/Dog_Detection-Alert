@@ -54,11 +54,15 @@ sudo apt install g++ libopencv-dev v4l-utils curl
 
 ### 2. Download the model
 
-`deploy.prototxt` is included in this repo. Download the model weights into the project folder:
+Download the MobileNet-SSD model files into the project folder:
 
 ```bash
+wget https://raw.githubusercontent.com/chuanqi305/MobileNet-SSD/master/deploy.prototxt
 wget https://raw.githubusercontent.com/chuanqi305/MobileNet-SSD/master/mobilenet_iter_73000.caffemodel
 ```
+
+Both files come from the [MobileNet-SSD](https://github.com/chuanqi305/MobileNet-SSD) project.
+
 
 ### 3. Configure Telegram (optional)
 
